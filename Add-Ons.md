@@ -1,4 +1,4 @@
-## PMPro BuddyPress
+## PMPro Add Ons list
 
 
 
@@ -40,7 +40,7 @@ https://www.paidmembershipspro.com/add-ons/pmpro-better-logins-report/
 
 #### Paid Memberships Pro - BuddyPress Add On
 Overview
-[Github Code](https://github.com/strangerstudios/pmpro-buddypress) | [Site Docs](https://www.paidmembershipspro.com/add-ons/buddypress-integration/) | [Wiki Docs](add-ons/pmpro-buddypress.md)
+[Github Code](https://github.com/strangerstudios/pmpro-buddypress) | [Site Docs](https://www.paidmembershipspro.com/add-ons/buddypress-integration/) | [Wiki Docs](https://github.com/pbrocks/pmpro-helpers/wiki/pmpro-buddypress)
 
 #### Paid Memberships Pro - Check Levels Add On
 https://www.paidmembershipspro.com/add-ons/pmpro-check-levels/
